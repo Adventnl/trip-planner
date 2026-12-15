@@ -1,0 +1,17 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#0066CC</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/DialogAction</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/DialogAction</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/DialogAction</item>
+    </style>
+    <style name="DialogAction" parent="android:style/Widget.Material.Button.Borderless">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">?android:attr/colorAccent</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+{
+  "name": "personal-trip-planner",
+  "private": true,
+  "scripts": {
+    "validate": "./gradlew testDebugUnitTest lintDebug assembleDebug",
+    "check": "./gradlew testDebugUnitTest lintDebug",
+    "build:android": "./gradlew assembleDebug",
+    "prevalidate": "node --test scripts/tests/amap.test.cjs",
+    "precheck": "node --test scripts/tests/amap.test.cjs"
+  }
+}
